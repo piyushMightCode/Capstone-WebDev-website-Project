@@ -37,7 +37,7 @@ CodeNest is a fully responsive static landing page built with only HTML5 and CSS
 2. Open `index.html` in any browser (no build step needed).
 3. Resize the window or use DevTools device mode (`Ctrl+Shift+M`) to see the breakpoints.
 
-Optional GitHub Pages link: `https://<your-username>.github.io/<repo-name>/`
+
 
 ## Files
 `index.html`, `style.css`, `images/` (SVG illustrations and icons), `screenshot-desktop.png`, `screenshot-mobile.png`, `README.md`
